@@ -17,6 +17,8 @@ color: white;
 .logo{
     color: lab(26.1542% 15.7545 -51.5504);
     font-size: 25px;
+    word-wrap: break-word;   /* old */
+  overflow-wrap: break-word;
 }
 
 .hero-title{
@@ -312,6 +314,8 @@ padding:80px 0 40px;
 .footer-logo{
     font-size:22px;
 font-weight:700;
+word-wrap: break-word;   /* old */
+  overflow-wrap: break-word;
 margin-bottom:15px;
 }
 
